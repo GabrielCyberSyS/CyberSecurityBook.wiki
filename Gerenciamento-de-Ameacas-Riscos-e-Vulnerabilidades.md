@@ -8,21 +8,21 @@ Um dos principais objetivos das organizações é proteger os recursos. Um recur
 
 Números de Seguro Social (SSNs) ou números de identificação nacional únicos atribuídos a indivíduos
 
-Datas de nascimento
+-Datas de nascimento
 
-Números de contas bancárias
+-Números de contas bancárias
 
-Endereços de correspondência
+-Endereços de correspondência
 
-Exemplos de recursos físicos incluem:
+-Exemplos de recursos físicos incluem:
 
-Quiosques de pagamento
+-Quiosques de pagamento
 
-Servidores
+-Servidores
 
-Computadores de mesa
+-Computadores de mesa
 
-Espaços de escritório
+-Espaços de escritório
 
 Algumas estratégias comuns usadas para gerenciar riscos incluem:
 
@@ -36,10 +36,11 @@ Mitigação: Diminuição do impacto de um risco conhecido
 
 Além disso, as organizações implementam processos de gerenciamento de riscos com base em frameworks amplamente aceitos para ajudar a proteger os recursos digitais e físicos de várias ameaças, riscos e vulnerabilidades. Exemplos de frameworks comumente usados no setor de segurança cibernética incluem o 
 ### National Institute of Standards and Technology Risco Management Framework
-[(NIST RMF](https://csrc.nist.gov/projects/risk-management/about-rmf)
+**[(NIST RMF](https://csrc.nist.gov/projects/risk-management/about-rmf)**
 ) e a Health Informações Trust Alliance
 [(HITRUST](https://hitrustalliance.net/product-tool/hitrust-csf/?utm_term=&utm_campaign=HITRUST_i1_PaidSearch&utm_source=adwords&utm_medium=ppc&hsa_acc=2724012343&hsa_cam=16641331914&hsa_grp=136906352837&hsa_ad=598980848547&hsa_src=g&hsa_tgt=dsa-1659695676388&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gclid=Cj0KCQiAorKfBhC0ARIsAHDzsluRN5tSpCQal-rYnZLo2wUNppQdUHUba82LMX3JMGOoRPEJ6wG6-LgaAryYEALw_wcB)
 ).
+
 
 Seguem alguns tipos comuns de ameaças, riscos e vulnerabilidades que você ajudará as organizações a gerenciar como profissional de segurança.
 

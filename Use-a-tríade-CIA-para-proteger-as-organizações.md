@@ -1,0 +1,17 @@
+# Use a tríade CIA para proteger as organizações
+Informações:Este item inclui conteúdo que ainda não foi traduzido para o idioma de sua preferência.
+Anteriormente, você foi apresentado à tríade Confiança, integridade e disponibilidade (CIA) e como ela ajuda as organizações a considerar e reduzir os riscos. Nesta leitura, você aprenderá como os analistas de segurança cibernética usam a tríade CIA no local de trabalho.
+
+A tríade CIA para analistas
+A tríade CIA é um modelo que ajuda a informar como as organizações consideram o risco ao configurar sistemas e políticas de segurança. Ela é composta por três elementos que os analistas de segurança cibernética e as organizações trabalham para manter: confidencialidade, integridade e disponibilidade. Manter um nível aceitável de risco e garantir que os sistemas e as políticas sejam projetados com esses elementos em mente ajuda a estabelecer uma postura de segurança bem-sucedida, que se refere à capacidade de uma organização de gerenciar a defesa de recursos e dados críticos e reagir a mudanças.
+
+Confidencialidade
+Confidencialidade é a ideia de que somente usuários autorizados podem acessar recursos ou dados específicos. Em uma organização, a confidencialidade pode ser aprimorada por meio da implementação de princípios de design, como o princípio do privilégio mínimo. O princípio do privilégio mínimo limita o acesso dos usuários apenas às informações necessárias para realizar tarefas relacionadas ao trabalho. Limitar o acesso é uma forma de manter a confidencialidade e a segurança dos dados privados.
+
+Integridade
+Integridade dos dados é a ideia de que os dados são comprovadamente corretos, autênticos e confiáveis. É essencial ter protocolos em vigor para verificar a autenticação dos dados. Uma maneira de verificar a Integridade dos dados é por meio da
+[criptografia](https://www.nist.gov/cryptography#:~:text=Cryptography%20uses%20mathematical%20techniques%20to,that%20drives%20research%20and%20innovation.)
+, que é usada para transformar os dados de modo que partes não autorizadas não possam lê-los ou adulterá-los (NIST, 2022). Outro exemplo de como uma organização pode implementar a integridade é ativar a criptografia, que é o processamento da conversão de dados de um formato legível em um formato codificado. A criptografia pode ser usada para impedir o acesso e garantir que os dados, como mensagens na plataforma de bate-papo interna de uma organização, não possam ser adulterados.
+
+Disponibilidade
+Disponibilidade é a ideia de que os dados são acessíveis àqueles que estão autorizados a usá-los. Quando um sistema adere aos princípios de disponibilidade e confidencialidade, os dados podem ser usados quando necessário. No local de trabalho, isso pode significar que a organização permite que funcionários remotos acessem sua rede interna para realizar seus trabalhos. É importante observar que o acesso aos dados na rede interna ainda é LIMIT, dependendo do tipo de acesso que os funcionários precisam para realizar seu trabalho. Se, por exemplo, um funcionário trabalha no departamento de contabilização da organização, ele pode precisar de acesso a contas corporativas, mas não a dados relacionados a projetos de desenvolvimento em andamento.

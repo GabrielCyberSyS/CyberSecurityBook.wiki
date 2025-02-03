@@ -7,4 +7,4 @@
 
 NIST Risk Management Framework  https://csrc.nist.gov/projects/risk-management/about-rmf
 
-![OWASP Security](https://img.shields.io/badge/OWASP-Security%20Principles-7B60A4?style=for-the-badge&logo=OWASP&logoColor=white)
+[![OWASP Security Principles](https://img.shields.io/badge/OWASP-Security%20Principles-7B60A4?style=for-the-badge&logo=OWASP&logoColor=white)](https://github.com/CyBERSySx/CyberSecurityBook/wiki/Princ%C3%ADpios-de-seguran%C3%A7a-da-OWASP)

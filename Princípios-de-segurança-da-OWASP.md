@@ -9,17 +9,17 @@ No local de trabalho, os princípios de segurança estão incorporados em suas t
 
 Anteriormente, você foi apresentado a vários princípios de segurança da OWASP. Esses princípios incluem:
 
-* Minimizar a superfície de ataque: A superfície de ataque refere-se a todas as possíveis vulnerabilidades que um agente de ameaças poderia explorar.
+- **Minimizar a superfície de ataque:** A superfície de ataque refere-se a todas as possíveis vulnerabilidades que um agente de ameaças poderia explorar.
 
-* Princípio do privilégio mínimo: Os usuários têm a menor quantidade de acesso necessária para realizar suas tarefas diárias.
+* **Princípio do privilégio mínimo**: Os usuários têm a menor quantidade de acesso necessária para realizar suas tarefas diárias.
 
-* Defesa em profundidade: As organizações devem ter vários controles de segurança que atenuem os riscos e as ameaças.
+* **Defesa em profundidade**: As organizações devem ter vários controles de segurança que atenuem os riscos e as ameaças.
 
-* Separação de tarefas: As ações críticas devem depender de várias pessoas, cada uma das quais deve seguir o princípio do privilégio mínimo.
+* **Separação de tarefas**: As ações críticas devem depender de várias pessoas, cada uma das quais deve seguir o princípio do privilégio mínimo.
 
-* Mantenha a segurança simples: Evite soluções desnecessariamente complicadas. A complexidade dificulta a segurança.
+* **Mantenha a segurança simples**: Evite soluções desnecessariamente complicadas. A complexidade dificulta a segurança.
 
-* Corrija os problemas de segurança corretamente: Quando ocorrerem incidentes de segurança, identifique a causa raiz, contenha o impacto, identifique as vulnerabilidades e realize testes para garantir que a correção seja bem-sucedida.
+* **Corrija os problemas de segurança corretamente**: Quando ocorrerem incidentes de segurança, identifique a causa raiz, contenha o impacto, identifique as vulnerabilidades e realize testes para garantir que a correção seja bem-sucedida.
 
 # Princípios adicionais de segurança da OWASP
 A seguir, você conhecerá outros quatro princípios de segurança da OWASP que os analistas de segurança cibernética e suas equipes usam para manter as operações organizacionais e as pessoas seguras.

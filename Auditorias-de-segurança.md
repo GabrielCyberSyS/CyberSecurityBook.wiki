@@ -47,27 +47,27 @@ Identificar o escopo da auditoria
 
 A auditoria deve:
 
-**Listar os recursos que serão avaliados** (por exemplo, se os firewalls estão configurados corretamente, se os PII estão seguros, se os recursos físicos estão trancados etc.)
+* **Listar os recursos que serão avaliados** (por exemplo, se os firewalls estão configurados corretamente, se os PII estão seguros, se os recursos físicos estão trancados etc.)
 
-Observar como a auditoria ajudará a organização a atingir seus objetivos desejados
+* Observar como a auditoria ajudará a organização a atingir seus objetivos desejados
 
-**Indicar a frequência com que a auditoria deve ser realizada**
+* Indicar a frequência com que a auditoria deve ser realizada
 
-Inclua uma Avaliação das políticas, protocolos e procedimentos organizacionais para garantir que estejam funcionando como pretendido e sendo implementados pelos funcionários
+* Inclua uma Avaliação das políticas, protocolos e procedimentos organizacionais para garantir que estejam funcionando como pretendido e sendo implementados pelos funcionários
 
-##  Avaliação de risco
+  ## Avaliação de risco
 
 Uma Avaliação de risco é usada para avaliar os riscos organizacionais identificados relacionados a orçamento, controles, processos internos e normas externas (ou seja, Reguladores).
 
-Conduzir a auditoria
+## Conduzir a auditoria
 
 **Ao realizar uma auditoria interna, você avaliará a segurança dos recursos identificados e listados no escopo da auditoria**.
 
-# Crie um plano de mitigação
+ ## Crie um plano de mitigação
 
 Um plano de mitigação é uma estratégia estabelecida para reduzir o nível de risco e os possíveis custos, penalidades ou outros problemas que possam afetar negativamente a postura de segurança da organização.
 
-Comunicar os resultados às partes interessadas
+## Comunicar os resultados às partes interessadas
 
 O resultado final desse processamento é o fornecimento de um relatório detalhado das descobertas, das melhorias sugeridas necessárias para reduzir o nível de risco da organização e dos Regulamentos e padrões de conformidade que a organização precisa cumprir. 
 

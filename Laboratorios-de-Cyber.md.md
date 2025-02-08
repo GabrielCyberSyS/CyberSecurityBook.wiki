@@ -38,7 +38,3 @@ LABORATÓRIOS GRATUITOS PARA TESTAR SUAS HABILIDADES REDTEAM/BLUETEAM e CTF
 * · Zenk-Segurança - https://lnkd.in/ewJ5rNx2
 * · Ciberdefensores - https://lnkd.in/dVcmjEw8
 * · TrytoHackme - [www.tryhackme.com](http://www.tryhackme.com/)
-
-COMPARTILHE COM SUA REDE, ALGUÉM PODE PRECISAR TAMBÉM!!!
-
-Conhecimento nunca é demais!!!

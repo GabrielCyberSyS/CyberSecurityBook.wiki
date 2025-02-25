@@ -1,5 +1,11 @@
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+
+https://www.wireshark.org/docs/wsug_html/
+
+🔗 [Guia Oficial do Wireshark](https://www.wireshark.org/docs/wsug_html/)
+
+
 [Computer Security Resource Center](https://csrc.nist.gov/projects/risk-management/about-rmf)
 
 
